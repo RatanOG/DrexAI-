@@ -1,0 +1,6 @@
+{
+  "name": "Drex AI",
+  "description": "Minimalist Claude-inspired AI chat assistant with real Gemini AI integration, Hindi and English support, and persistent chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
